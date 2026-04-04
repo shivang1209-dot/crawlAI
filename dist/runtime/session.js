@@ -17,6 +17,7 @@ export class CrawlSession {
     brief;
     discoveredUrls = new Set();
     visitedCanonical = new Set();
+    abandonedNavigationCanonical = new Set();
     facts = new Set();
     actionLog = [];
     routeEdges = [];
@@ -48,6 +49,9 @@ export class CrawlSession {
             else {
                 this.seedVisitedFromLegacyResumeState(input.state);
             }
+            for (const u of input.state.abandonedNavigationCanonicalUrls ?? []) {
+                this.abandonedNavigationCanonical.add(u);
+            }
             for (const fact of input.state.facts) {
                 this.facts.add(fact);
             }
@@ -75,6 +79,7 @@ export class CrawlSession {
             lastUrl: this.lastUrl,
             discoveredUrls: Array.from(this.discoveredUrls),
             visitedCanonicalUrls: Array.from(this.visitedCanonical).sort((a, b) => a.localeCompare(b, "en")),
+            abandonedNavigationCanonicalUrls: Array.from(this.abandonedNavigationCanonical).sort((a, b) => a.localeCompare(b, "en")),
             facts: Array.from(this.facts),
             actionLog: [...this.actionLog],
             routeEdges: dedupeRouteEdges(this.routeEdges),
@@ -184,7 +189,19 @@ export class CrawlSession {
             discoveredRawUrls: this.getDiscoveredUrls(),
             visitedCanonical: this.visitedCanonical,
             siteOrigin: siteOriginFromBriefTarget(this.brief.targetUrl),
+            abandonedCanonical: this.abandonedNavigationCanonical,
         });
+    }
+    async recordCoverageNavigationAbandoned(canonicalUrl, detail, attempts) {
+        this.abandonedNavigationCanonical.add(canonicalUrl);
+        this.facts.add(`Abandoned navigation after ${String(attempts)} failed attempts: ${canonicalUrl} — ${detail}`);
+        await this.flushState();
+    }
+    async recordStepRecoverableError(step, message) {
+        const ts = new Date().toISOString();
+        this.actionLog.push(`[${ts}] WARN step ${String(step)} (recovered) -> ${message}`);
+        this.facts.add(`Recovered error at step ${String(step)}: ${message}`);
+        await this.flushState();
     }
     getFacts() {
         return Array.from(this.facts);

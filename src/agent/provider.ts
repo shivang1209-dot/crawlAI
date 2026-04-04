@@ -1,5 +1,26 @@
 import type { AgentDecision, CrawlBrief, PageObservation } from "../types.js";
 
+export interface LoginFieldCandidate {
+  selector: string;
+  tagName: string;
+  type?: string;
+  name?: string;
+  placeholder?: string;
+  label: string;
+}
+
+export interface PlannerLoginContext {
+  credentialsPrompt: string;
+  applicationDescription: string;
+  loginPageUrl: string;
+  fields: LoginFieldCandidate[];
+}
+
+export interface LoginFillStep {
+  selector: string;
+  value: string;
+}
+
 export interface PlannerDecisionContext {
   brief: CrawlBrief;
   observation: PageObservation;
@@ -21,4 +42,5 @@ export interface PlannerSummaryContext {
 export interface PlannerProvider {
   decide(context: PlannerDecisionContext): Promise<AgentDecision>;
   summarize(context: PlannerSummaryContext): Promise<string>;
+  planLoginFill(context: PlannerLoginContext): Promise<LoginFillStep[]>;
 }

@@ -80,6 +80,10 @@ function parseStructuredBrief(inputText) {
                 partial.sessionFile = value;
             if (key === "objective")
                 partial.objective = value;
+            if (key === "credentials prompt" || key === "login credentials") {
+                partial.credentialsPrompt = value;
+                continue;
+            }
             if (key === "credentials")
                 inCredentials = true;
             continue;
@@ -105,9 +109,9 @@ async function mergeWithInteractiveFallback(partial, sessionFile) {
         const loginUrl = crawlMode === "authenticated"
             ? partial.loginUrl ?? (await askRequired(rl, "Login URL: "))
             : undefined;
-        const credentials = crawlMode === "authenticated"
-            ? await mergeCredentials(rl, partial.credentials ?? {})
-            : {};
+        const authSecrets = crawlMode === "authenticated"
+            ? await resolveAuthCredentials(rl, partial)
+            : { credentials: {} };
         const objective = partial.objective ??
             ((await askOptional(rl, "Objective (default: map routes, workflows, and forms): ")) ||
                 "Map routes, workflows, and forms.");
@@ -126,7 +130,8 @@ async function mergeWithInteractiveFallback(partial, sessionFile) {
             applicationDescription,
             crawlMode,
             loginUrl,
-            credentials,
+            credentials: authSecrets.credentials,
+            credentialsPrompt: authSecrets.credentialsPrompt,
             objective,
             postLoginUrl,
             postLoginSelector,
@@ -159,28 +164,24 @@ async function askMode(rl, fallback) {
     }
     return fallback;
 }
-async function mergeCredentials(rl, seed) {
-    const credentials = { ...seed };
-    if (Object.keys(credentials).length > 0) {
-        const keepSeed = (await rl.question("Use credentials from the brief? [Y/n]: "))
+async function resolveAuthCredentials(rl, partial) {
+    const filePrompt = partial.credentialsPrompt?.trim();
+    const fileCreds = partial.credentials ?? {};
+    const hasFileKeys = Object.keys(fileCreds).length > 0;
+    if (filePrompt && hasFileKeys) {
+        return { credentials: { ...fileCreds }, credentialsPrompt: filePrompt };
+    }
+    if (filePrompt) {
+        return { credentials: {}, credentialsPrompt: filePrompt };
+    }
+    if (hasFileKeys) {
+        const keepFile = (await rl.question("Use key/value credentials from the brief file? [Y/n]: "))
             .trim()
             .toLowerCase();
-        if (keepSeed === "n" || keepSeed === "no") {
-            for (const key of Object.keys(credentials)) {
-                delete credentials[key];
-            }
+        if (keepFile !== "n" && keepFile !== "no") {
+            return { credentials: { ...fileCreds } };
         }
     }
-    while (true) {
-        const key = (await rl.question("Credential key (blank to finish): ")).trim();
-        if (!key)
-            break;
-        const value = await rl.question(`Value for ${key}: `);
-        credentials[key] = value.trim();
-    }
-    if (Object.keys(credentials).length === 0) {
-        console.log("No credentials captured yet.");
-        return mergeCredentials(rl, credentials);
-    }
-    return credentials;
+    const credentialsPrompt = await askRequired(rl, "Login credentials (free-form — usernames, passwords, and any hints): ");
+    return { credentials: {}, credentialsPrompt };
 }

@@ -54,6 +54,7 @@ export function sortUrlsForCoverageQueue(urls) {
 }
 export function pickUnvisitedNavigationTargets(input) {
     const candidates = new Set();
+    const skip = input.abandonedCanonical;
     for (const raw of input.discoveredRawUrls) {
         if (!isHtmlNavigationTarget(raw, input.siteOrigin)) {
             continue;
@@ -63,6 +64,9 @@ export function pickUnvisitedNavigationTargets(input) {
             continue;
         }
         if (input.visitedCanonical.has(c)) {
+            continue;
+        }
+        if (skip?.has(c)) {
             continue;
         }
         candidates.add(c);

@@ -25,6 +25,35 @@ export const DEFAULT_NAVIGATION_TIMEOUT_MS = toNumber(
   15_000,
 );
 
+/** Retries per browser action (e.g. navigate) after a failure. */
+export const DEFAULT_ACTION_MAX_ATTEMPTS = toNumber(
+  process.env.CRAWLAI_ACTION_MAX_ATTEMPTS,
+  3,
+);
+
+/** Retries when the planner returns invalid JSON or HTTP errors. */
+export const DEFAULT_PLANNER_MAX_ATTEMPTS = toNumber(
+  process.env.CRAWLAI_PLANNER_MAX_ATTEMPTS,
+  3,
+);
+
+/** Full login flow (load → fill → submit) retries when post-login checks fail. */
+export const DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS = toNumber(
+  process.env.CRAWLAI_LOGIN_FLOW_MAX_ATTEMPTS,
+  3,
+);
+
+export const DEFAULT_LOGIN_POST_SUBMIT_WAIT_MS = toNumber(
+  process.env.CRAWLAI_LOGIN_POST_SUBMIT_WAIT_MS,
+  5_000,
+);
+
+/** Extra wait for client-side router to leave the login hash (e.g. #/login → #/home). */
+export const DEFAULT_LOGIN_HASH_WAIT_MS = toNumber(
+  process.env.CRAWLAI_LOGIN_HASH_WAIT_MS,
+  10_000,
+);
+
 export const OLLAMA_PROVIDER =
   (process.env.OLLAMA_PROVIDER?.toLowerCase() as OllamaProviderMode | undefined) ??
   "cloud";
