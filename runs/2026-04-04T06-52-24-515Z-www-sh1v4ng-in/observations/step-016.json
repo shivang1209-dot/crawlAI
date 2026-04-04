@@ -1,0 +1,552 @@
+{
+  "timestamp": "2026-04-04T06:59:56.452Z",
+  "step": 16,
+  "url": "https://www.sh1v4ng.in/search?q=Admin+Bot",
+  "title": "Search | sh1v4ng",
+  "headings": [],
+  "forms": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1)",
+      "method": "get",
+      "action": "https://www.sh1v4ng.in/search?q=Admin+Bot",
+      "fields": [
+        {
+          "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+          "type": "text",
+          "placeholder": "Search..."
+        }
+      ]
+    }
+  ],
+  "textExcerpt": "> sh1v4ng _ About Skills Writeups Blogs Notes CV Contact root@cyber:~$ grep -r >Click a keyword to filter: #1337UP #AI #AI Exploitation #AI Security #AOC24 #API #API Security #API Testing #AWS #AWSCLI #Access Control #Admin Bot #Advent Of Cyber #Application Programming Interface #Archangel #Authentication Bypass #Authorization Bypass #Bash #Binary Exploit #Binary Exploitation #Blind RCE #BloodHound #Boot2Root #Breaking Crypto the Simple Way #Burp Suite #CTF #CVE-2019-1388 #CVE-2025-55182 #Cloud Computing #Cloudtrail #Credential Reuse #Cron #Cron Jobs #Cronjob #Cryptographic Failures #Cryptography #Default Credentials #Deterministic Key #Digital Forensics #Directory Enumeration 1 result(s) Writeup Cupid's Matchmaker - TryHackMe Writeup | Stored XSS to Admin Bot Flag Theft 2026-02-16 Cupid's Matchmaker TryHackMe writeup — Love At First Breach 2026: stored XSS in survey, admin bot review, and exfiltration of /flag to capture the flag. #TryHackMe #Love At First Breach #LABCTF #CTF #Stored XSS > sh1v4ng _ _ GitHub LinkedIn shivangtiwari2415@gmail.com $ echo \"Open to Red Team Security Research and Security Engineering roles.\" > Open to Red Team Security Research and Security Engineering roles. $ uptime > Portfolio online since 2024 | Last updated: Mar 2026 \"No one is useless in this world who lightens the burdens of another.\" — Charles Dickens Considered a small donation if you found any of the walkthrough or blog posts helpful. Much appreciate :) Buy me a coffee © 2026 Shivang Tiwari. Built with Next.js. Hack the planet.",
+  "sameOriginLinks": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _",
+      "href": "https://www.sh1v4ng.in/"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "About",
+      "href": "https://www.sh1v4ng.in/#about"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "tagName": "a",
+      "role": "",
+      "text": "Skills",
+      "href": "https://www.sh1v4ng.in/#skills"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "tagName": "a",
+      "role": "",
+      "text": "Writeups",
+      "href": "https://www.sh1v4ng.in/writeups"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "tagName": "a",
+      "role": "",
+      "text": "Blogs",
+      "href": "https://www.sh1v4ng.in/blogs"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(5)",
+      "tagName": "a",
+      "role": "",
+      "text": "Notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(6)",
+      "tagName": "a",
+      "role": "",
+      "text": "CV",
+      "href": "https://www.sh1v4ng.in/cv"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "#1337UP",
+      "href": "https://www.sh1v4ng.in/search?q=1337UP"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "tagName": "a",
+      "role": "",
+      "text": "#AI",
+      "href": "https://www.sh1v4ng.in/search?q=AI"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "tagName": "a",
+      "role": "",
+      "text": "#AI Exploitation",
+      "href": "https://www.sh1v4ng.in/search?q=AI%20Exploitation"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "tagName": "a",
+      "role": "",
+      "text": "#AI Security",
+      "href": "https://www.sh1v4ng.in/search?q=AI%20Security"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(5)",
+      "tagName": "a",
+      "role": "",
+      "text": "#AOC24",
+      "href": "https://www.sh1v4ng.in/search?q=AOC24"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(6)",
+      "tagName": "a",
+      "role": "",
+      "text": "#API",
+      "href": "https://www.sh1v4ng.in/search?q=API"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(7)",
+      "tagName": "a",
+      "role": "",
+      "text": "#API Security",
+      "href": "https://www.sh1v4ng.in/search?q=API%20Security"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(8)",
+      "tagName": "a",
+      "role": "",
+      "text": "#API Testing",
+      "href": "https://www.sh1v4ng.in/search?q=API%20Testing"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(9)",
+      "tagName": "a",
+      "role": "",
+      "text": "#AWS",
+      "href": "https://www.sh1v4ng.in/search?q=AWS"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(10)",
+      "tagName": "a",
+      "role": "",
+      "text": "#AWSCLI",
+      "href": "https://www.sh1v4ng.in/search?q=AWSCLI"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(11)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Access Control",
+      "href": "https://www.sh1v4ng.in/search?q=Access%20Control"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(12)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Admin Bot",
+      "href": "https://www.sh1v4ng.in/search?q=Admin%20Bot"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(13)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Advent Of Cyber",
+      "href": "https://www.sh1v4ng.in/search?q=Advent%20Of%20Cyber"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(14)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Application Programming Interface",
+      "href": "https://www.sh1v4ng.in/search?q=Application%20Programming%20Interface"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(15)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Archangel",
+      "href": "https://www.sh1v4ng.in/search?q=Archangel"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(16)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Authentication Bypass",
+      "href": "https://www.sh1v4ng.in/search?q=Authentication%20Bypass"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(17)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Authorization Bypass",
+      "href": "https://www.sh1v4ng.in/search?q=Authorization%20Bypass"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(18)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Bash",
+      "href": "https://www.sh1v4ng.in/search?q=Bash"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(19)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Binary Exploit",
+      "href": "https://www.sh1v4ng.in/search?q=Binary%20Exploit"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(20)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Binary Exploitation",
+      "href": "https://www.sh1v4ng.in/search?q=Binary%20Exploitation"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(21)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Blind RCE",
+      "href": "https://www.sh1v4ng.in/search?q=Blind%20RCE"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(22)",
+      "tagName": "a",
+      "role": "",
+      "text": "#BloodHound",
+      "href": "https://www.sh1v4ng.in/search?q=BloodHound"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(23)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Boot2Root",
+      "href": "https://www.sh1v4ng.in/search?q=Boot2Root"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(24)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Breaking Crypto the Simple Way",
+      "href": "https://www.sh1v4ng.in/search?q=Breaking%20Crypto%20the%20Simple%20Way"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(25)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Burp Suite",
+      "href": "https://www.sh1v4ng.in/search?q=Burp%20Suite"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(26)",
+      "tagName": "a",
+      "role": "",
+      "text": "#CTF",
+      "href": "https://www.sh1v4ng.in/search?q=CTF"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(27)",
+      "tagName": "a",
+      "role": "",
+      "text": "#CVE-2019-1388",
+      "href": "https://www.sh1v4ng.in/search?q=CVE-2019-1388"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(28)",
+      "tagName": "a",
+      "role": "",
+      "text": "#CVE-2025-55182",
+      "href": "https://www.sh1v4ng.in/search?q=CVE-2025-55182"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(29)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cloud Computing",
+      "href": "https://www.sh1v4ng.in/search?q=Cloud%20Computing"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(30)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cloudtrail",
+      "href": "https://www.sh1v4ng.in/search?q=Cloudtrail"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(31)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Credential Reuse",
+      "href": "https://www.sh1v4ng.in/search?q=Credential%20Reuse"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(32)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cron",
+      "href": "https://www.sh1v4ng.in/search?q=Cron"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(33)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cron Jobs",
+      "href": "https://www.sh1v4ng.in/search?q=Cron%20Jobs"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(34)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cronjob",
+      "href": "https://www.sh1v4ng.in/search?q=Cronjob"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(35)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cryptographic Failures",
+      "href": "https://www.sh1v4ng.in/search?q=Cryptographic%20Failures"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(36)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cryptography",
+      "href": "https://www.sh1v4ng.in/search?q=Cryptography"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(37)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Default Credentials",
+      "href": "https://www.sh1v4ng.in/search?q=Default%20Credentials"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(38)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Deterministic Key",
+      "href": "https://www.sh1v4ng.in/search?q=Deterministic%20Key"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(39)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Digital Forensics",
+      "href": "https://www.sh1v4ng.in/search?q=Digital%20Forensics"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(40)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Directory Enumeration",
+      "href": "https://www.sh1v4ng.in/search?q=Directory%20Enumeration"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "Writeup Cupid's Matchmaker - TryHackMe Writeup | Stored XSS to Admin Bot Flag Theft 2026-02-16 Cupid's Matchmaker TryHackMe writeup — Love At First Breach 2026:",
+      "href": "https://www.sh1v4ng.in/writeups/tryhackme/cupids-matchmaker"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "#TryHackMe",
+      "href": "https://www.sh1v4ng.in/search?q=TryHackMe"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Love At First Breach",
+      "href": "https://www.sh1v4ng.in/search?q=Love%20At%20First%20Breach"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "tagName": "a",
+      "role": "",
+      "text": "#LABCTF",
+      "href": "https://www.sh1v4ng.in/search?q=LABCTF"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "tagName": "a",
+      "role": "",
+      "text": "#CTF",
+      "href": "https://www.sh1v4ng.in/search?q=CTF"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(5)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Stored XSS",
+      "href": "https://www.sh1v4ng.in/search?q=Stored%20XSS"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _ _",
+      "href": "https://www.sh1v4ng.in/"
+    }
+  ],
+  "buttons": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+      "tagName": "button",
+      "role": "",
+      "text": ""
+    }
+  ],
+  "inputs": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+      "tagName": "input",
+      "role": "",
+      "text": "",
+      "type": "text",
+      "placeholder": "Search..."
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > input:nth-of-type(1)",
+      "tagName": "input",
+      "role": "",
+      "text": "",
+      "type": "search",
+      "placeholder": "Search writeups, blogs, tags..."
+    }
+  ],
+  "recentRequests": [
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups/tryhackme/cupids-matchmaker?_rsc=1wxz2"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups/tryhackme/cupids-matchmaker?_rsc=1gag7"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups/tryhackme/cupids-matchmaker?_rsc=11wbb"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/?_rsc=rx6hb"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/?_rsc=s8l3a"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/480-f40cf0f90fc0247e.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/page-983629204f9c544d.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/cv?_rsc=rx6hb"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/cv?_rsc=pkm9f"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/cv?_rsc=kst1i"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/notes?_rsc=rx6hb"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/notes?_rsc=1ljf8"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/cv/page-436dd88bd1fbf6c7.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/notes?_rsc=13oo2"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=rx6hb"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=kwcrv"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/notes/page-519282b4965d4224.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=1sfb1"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=rx6hb"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=1dia1"
+    }
+  ],
+  "spaSignals": [
+    "nextjs",
+    "bundled-js",
+    "history-navigation"
+  ],
+  "screenshotPath": "/Users/sh1v4ng/crawlAI/runs/2026-04-04T06-52-24-515Z-www-sh1v4ng-in/screenshots/step-016.png"
+}

@@ -1,0 +1,262 @@
+{
+  "timestamp": "2026-04-04T06:53:26.483Z",
+  "step": 3,
+  "url": "https://www.sh1v4ng.in/cv",
+  "title": "CV | Shivang Tiwari",
+  "headings": [
+    "Shivang Tiwari",
+    "//Summary",
+    "//Skills & Tools",
+    "//Experience",
+    "SDE - I (Security)",
+    "SDE Security Intern",
+    "President",
+    "//Events Organised & Volunteered",
+    "//Achievements",
+    "BFCET Hack 2024 — Runners Up"
+  ],
+  "forms": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1)",
+      "method": "get",
+      "action": "https://www.sh1v4ng.in/cv",
+      "fields": [
+        {
+          "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+          "type": "text",
+          "placeholder": "Search..."
+        }
+      ]
+    }
+  ],
+  "textExcerpt": "> sh1v4ng _ About Skills Writeups Blogs Notes CV Contact root@cyber:~$ cat ./resume.json Shivang Tiwari Security Engineer (Red Team Research & Offensive Security) New Delhi, India (Remote) | shivangtiwari2415@gmail.com | GitHub //Summary Dynamic Security Engineer with a strong foundation in VAPT and offensive security engineering. Experienced in building and automating detection logic for web, API, and cloud (AWS) environments, collaborating across pentest and product teams to deliver scalable, secure systems. Focused on red team security research with practical automation. Top 1% TryHackMe Rank 30+ CTF Events 1+ Year Industry Experience 5+ Events Organised //Skills & Tools Red Team Tooling Security Engineering Cloud & Infra CTF & Analysis Burp Suite OWASP ZAP SQLMap Nmap Gobuster Metasploit >Additional expertise: Advanced Persistent Threat Simulation Attack Chain Development DAST / SAST Pipeline Engineering AI-Driven Vulnerability Detection Autonomous Security Agents Cloud Offense & Defense (AWS) API Fuzzing & Business Logic Abuse WAF / IDS Evasion Techniques Threat Intelligence & Modelling Incident Response & Triage Detection Engineering (Sigma/YARA) Security Automation & Orchestration //Experience 1 SDE - I (Security) Astra Security Jun 2025 - Present Contributing to AttackAI, an AI-powered vulnerability detection engine for web, API, and cloud environments. Leading scanner team roadmap, attack path design, and implementation for DAST (Web/API) and cloud offsec checks. OWASP Top 10 Web/API/Cloud DAST Scanner Team Lead 2 SDE Security Intern Astra Security Feb 2025 - Jun 2025 Enhanced DAST infrastructure for web and API vulnerability detection. Built secure, modular automation in Python/Java/JavaScript integrated with YAML-based detection pipelines. OWASP ZAP Automation Pipelines Detection Engineering 3 President Association Of Computer Enthusiasts (ACE) Dec 2022 - May 2025 Led a 500+ member technical community at VIPS-TC, New Delhi. Organized flagship events including ACECTF 1.0 (Jeopardy CTF, 659 teams), HackVSIT 5.0 & 6.0 (North India's biggest hackathon), and multiple workshops, mentoring juniors and coordinating cross-team operations. Community Leadership CTF Operations Hackathon Management Mentorship //Events Organised & Volunteered Lead OrganizerHackVSIT 6.0 Apr 2025 North India's biggest hackathon at VIPS-TC, New Delhi. 24-hour hackathon with 6 themes, featuring sponsors like Astra Security, Polygon, ETHIndia, and Aptos. Managed operations, logistics, and judging across 300+ participants. OrganizerACECTF 1.0 Feb 2025 ACE's inaugural Jeopardy-style CTF tournament hosted on CTFTime. 659 teams participated globally across Web, Pwn, Cryptography, Reverse Engineering, OSINT, Binary Exploitation, and Digital Forensics categories. Sponsored by EC-Council, .xyz Domains, and Bounty Security. OrganizerSIH 2024 Grand Finale Dec 2024 Organized the Smart India Hackathon 2024 Grand Finale node at VIPS, New Delhi. Coordinated logistics, mentoring, and judging for participating teams. VolunteerHackVSIT 5.0 Apr 2024 North India's most influential hackathon at VIPS. Coordinated on-ground operations and participant support for the 24-hour hackathon. OrganizerTechnical Day 2025, VIPS 2025 Organized the annual Technical Day celebration at VIPS-TC featuring workshops, tech talks, and live demos. //Achievements BFCET Hack 2024 — Runners Up 2024 Runner up in the BFCET Hack 2024 hackathon held in Bathinda, Punjab as part of Team CodeX. //Projects SafeDocs Jul 2024 - Sep 2024 Privacy-focused web application that securely detects and extracts PII from documents (PDFs/images) with a strong emphasis on data security and compliance. PII Detection Secure Document Processing Privacy-first Design KarvIt Jan 2024 - Apr 2024 Python-based GUI tool for file carving from disk images, useful for digital forensics, data recovery, and incident investigations. Digital Forensics File Carving Python GUI //Education Master of Computer Applications (Cybersecurity) 2025 - 2027 Amity University Online Remote program focused on advanced cybersecurity coursework. Bachelor of Computer Applications 2022 - 2025 Guru Gobind Singh Indraprastha University Cybersecurity specialization with GPA 8.9. //Certifications Google Google Cybersecurity Professional Certificate Completed View Certificate → CNSP Certified Network Security Professional (The SecOps Group) Completed View Certificate → CS50x CS50x: Introduction to Computer Science (Harvard) Completed View Certificate → CS50CS CS50 Cybersecurity (Harvard) Completed View Certificate → Download Full CV (PDF) > sh1v4ng _ _ GitHub LinkedIn shivangtiwari2415@gmail.com $ echo \"Open to Red Team Security Research and Security Engineering roles.\" > Open to Red Team Security Research and Security Engineering roles. $ uptime > Portfolio online since 2024 | Last updated: Mar 2026 \"No one is useless in this world who lightens the burdens of another.\" — Charles Dickens Considered a small donation if you found any of t",
+  "sameOriginLinks": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _",
+      "href": "https://www.sh1v4ng.in/"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "About",
+      "href": "https://www.sh1v4ng.in/#about"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "tagName": "a",
+      "role": "",
+      "text": "Skills",
+      "href": "https://www.sh1v4ng.in/#skills"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "tagName": "a",
+      "role": "",
+      "text": "Writeups",
+      "href": "https://www.sh1v4ng.in/writeups"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "tagName": "a",
+      "role": "",
+      "text": "Blogs",
+      "href": "https://www.sh1v4ng.in/blogs"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(5)",
+      "tagName": "a",
+      "role": "",
+      "text": "Notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(6)",
+      "tagName": "a",
+      "role": "",
+      "text": "CV",
+      "href": "https://www.sh1v4ng.in/cv"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "tagName": "a",
+      "role": "",
+      "text": "5+ Events Organised",
+      "href": "https://www.sh1v4ng.in/cv#events"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "Download Full CV (PDF)",
+      "href": "https://www.sh1v4ng.in/Shivang_Tiwari_CV.pdf"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _ _",
+      "href": "https://www.sh1v4ng.in/"
+    }
+  ],
+  "buttons": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+      "tagName": "button",
+      "role": "",
+      "text": ""
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(1)",
+      "tagName": "button",
+      "role": "",
+      "text": "Red Team Tooling",
+      "type": "button"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+      "tagName": "button",
+      "role": "",
+      "text": "Security Engineering",
+      "type": "button"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(3)",
+      "tagName": "button",
+      "role": "",
+      "text": "Cloud & Infra",
+      "type": "button"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(4)",
+      "tagName": "button",
+      "role": "",
+      "text": "CTF & Analysis",
+      "type": "button"
+    }
+  ],
+  "inputs": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+      "tagName": "input",
+      "role": "",
+      "text": "",
+      "type": "text",
+      "placeholder": "Search..."
+    }
+  ],
+  "recentRequests": [
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/notes?_rsc=tqoh5"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/cv?_rsc=7uv4y"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/cv?_rsc=1jz84"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/cv?_rsc=1yuof"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/notes?_rsc=4g1e2"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/notes?_rsc=13v0n"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=7uv4y"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=nre9q"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=tk6ck"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/notes/page-519282b4965d4224.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=7uv4y"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=gj0kw"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=1og4p"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/?_rsc=7uv4y"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/?_rsc=twg59"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/search?_rsc=7uv4y"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/search?_rsc=1ber1"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/page-983629204f9c544d.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/search?_rsc=1spzl"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/search/page-fc1e098f308b845b.js"
+    }
+  ],
+  "spaSignals": [
+    "nextjs",
+    "bundled-js",
+    "history-navigation"
+  ],
+  "screenshotPath": "/Users/sh1v4ng/crawlAI/runs/2026-04-04T06-52-24-515Z-www-sh1v4ng-in/screenshots/step-003.png"
+}

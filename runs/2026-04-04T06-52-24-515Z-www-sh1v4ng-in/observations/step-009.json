@@ -1,0 +1,239 @@
+{
+  "timestamp": "2026-04-04T06:56:26.474Z",
+  "step": 9,
+  "url": "https://www.sh1v4ng.in/notes/microsoft-learn-cloud",
+  "title": "Welcome | sh1v4ng",
+  "headings": [
+    "Cloud Computing Basics",
+    "###Cloud Computing",
+    "###Cloud Models",
+    "###Consumption-based Model",
+    "###Benefits of Cloud",
+    "###Management in the Cloud",
+    "###Service Models in Cloud Computing"
+  ],
+  "forms": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1)",
+      "method": "get",
+      "action": "https://www.sh1v4ng.in/notes/microsoft-learn-cloud",
+      "fields": [
+        {
+          "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+          "type": "text",
+          "placeholder": "Search..."
+        }
+      ]
+    }
+  ],
+  "textExcerpt": "> sh1v4ng _ About Skills Writeups Blogs Notes CV Contact Notes / Cloud Computing Basics Cloud Computing Basics 2024-07-08 #Cloud Computing ### Cloud Computing Cloud computing is the delivery of computing services over the internet. These services include common IT infrastructure such as virtual machines, storage, databases, and networking, enabling businesses to access and use IT resources without maintaining physical infrastructure. ### Cloud Models The three main cloud models are: private, public, and hybrid. > Private Cloud A private cloud is, in some ways, the natural evolution from a corporate datacenter. It’s a cloud that’s used exclusively by a single entity, providing more control and security over the computing resources. > Public Cloud A public cloud is built, controlled, and maintained by a third-party cloud provider. Anyone who wants to purchase cloud services can access and use resources from the public cloud, which offers scalability and flexibility. > Hybrid Cloud A hybrid cloud is a computing environment that uses both public and private clouds in an interconnected manner. It allows for greater flexibility and optimization by enabling private clouds to scale with public cloud resources when there's increased, temporary demand. ### Consumption-based Model Cloud computing follows an OpEx (Operational Expenditure) model because it operates on a consumption-based approach. You don't pay for the physical infrastructure, electricity, security, or maintenance of a datacenter. Instead, you pay only for the IT resources you use. If no resources are used in a given month, you incur no charges for those resources. ### Benefits of Cloud Cloud computing offers several key benefits: > Availability: Ensures maximum availability, minimizing disruptions due to events or failures. > Scalability: The ability to adjust resources in real-time based on demand, ensuring efficient resource allocation. > Reliability: The ability of a system to recover from failures and continue to function smoothly. > Predictability: Provides confidence in both performance and cost, allowing for predictable service and budget management. > Governance & Compliance: Cloud platforms include features that support governance and compliance with corporate standards and government regulations. Templates help maintain these standards, and resources can be updated as standards change. ### Management in the Cloud Managing cloud resources efficiently includes: > i. Automatic Scaling: Cloud services can automatically scale resources up or down based on demand. > ii. Template-based Deployment: Resources can be deployed based on pre-configured templates, eliminating manual configuration. > iii. Monitoring and Health Management: You can monitor the health of resources and automatically replace failing ones. > iv. Real-time Alerts: Automatic alerts based on predefined metrics help you track performance and issues in real time. Cloud resources can be managed in several ways: > a. Web Portal: Through a web interface to configure and manage resources. > b. Command Line Interface (CLI): Allows for more granular control and automation. > c. APIs: For integration and management of resources programmatically. > d. PowerShell: Automation and scripting using PowerShell for managing cloud resources. ### Service Models in Cloud Computing Infrastructure as a Service (IaaS) In the IaaS model, the cloud provider is responsible for maintaining the physical hardware, network connectivity, and physical security of the cloud infrastructure. You, as the customer, are responsible for managing everything else, such as the operating system, network configuration, database, storage, and applications. Platform as a Service (PaaS) In a PaaS environment, the cloud provider manages the physical infrastructure, security, and internet connectivity, as well as the operating systems, middleware, development tools, and business intelligence services needed to build and deploy applications. The customer focuses on developing their own applications, without worrying about the underlying infrastructure. Software as a Service (SaaS) SaaS is the most complete cloud service model from a product perspective. With SaaS, you are essentially renting or using fully developed software applications hosted on the cloud. These applications are managed by the cloud provider and are accessible via the internet, freeing you from the need to install and maintain software on local systems. ← Back to notes > sh1v4ng _ _ GitHub LinkedIn shivangtiwari2415@gmail.com $ echo \"Open to Red Team Security Research and Security Engineering roles.\" > Open to Red Team Security Research and Security Engineering roles. $ uptime > Portfolio online since 2024 | Last updated: Mar 2026 \"No one is useless in this world who lightens the burdens of another.\" — Charles Dickens Considered a small donation if you found any of the walkthrough or blog posts helpful. Much appreciate :) Buy me a coffee © 2026 Shivang Tiwari. Bu",
+  "sameOriginLinks": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _",
+      "href": "https://www.sh1v4ng.in/"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "About",
+      "href": "https://www.sh1v4ng.in/#about"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "tagName": "a",
+      "role": "",
+      "text": "Skills",
+      "href": "https://www.sh1v4ng.in/#skills"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "tagName": "a",
+      "role": "",
+      "text": "Writeups",
+      "href": "https://www.sh1v4ng.in/writeups"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "tagName": "a",
+      "role": "",
+      "text": "Blogs",
+      "href": "https://www.sh1v4ng.in/blogs"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(5)",
+      "tagName": "a",
+      "role": "",
+      "text": "Notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(6)",
+      "tagName": "a",
+      "role": "",
+      "text": "CV",
+      "href": "https://www.sh1v4ng.in/cv"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "Notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "#Cloud Computing",
+      "href": "https://www.sh1v4ng.in/search?q=Cloud%20Computing"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "← Back to notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _ _",
+      "href": "https://www.sh1v4ng.in/"
+    }
+  ],
+  "buttons": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+      "tagName": "button",
+      "role": "",
+      "text": ""
+    }
+  ],
+  "inputs": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+      "tagName": "input",
+      "role": "",
+      "text": "",
+      "type": "text",
+      "placeholder": "Search..."
+    }
+  ],
+  "recentRequests": [
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/search?q=Cloud%20Computing&_rsc=611tn"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/search?q=Cloud%20Computing&_rsc=eyjxj"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/notes?_rsc=zxob6"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/notes?_rsc=1f2m1"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/notes?_rsc=16laa"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/search/page-fc1e098f308b845b.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/cv?_rsc=zxob6"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/cv?_rsc=ee9w2"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/cv?_rsc=1l0ka"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=zxob6"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=5ktu0"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=11jeu"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/480-f40cf0f90fc0247e.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/cv/page-436dd88bd1fbf6c7.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=zxob6"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=1w5tl"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=1cmb8"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/?_rsc=zxob6"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "https://www.sh1v4ng.in/?_rsc=1fzl4"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/page-983629204f9c544d.js"
+    }
+  ],
+  "spaSignals": [
+    "nextjs",
+    "bundled-js",
+    "history-navigation"
+  ],
+  "screenshotPath": "/Users/sh1v4ng/crawlAI/runs/2026-04-04T06-52-24-515Z-www-sh1v4ng-in/screenshots/step-009.png"
+}

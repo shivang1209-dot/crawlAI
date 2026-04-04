@@ -1,0 +1,4 @@
+Target URL: https://www.sh1v4ng.in
+Application Type/Architecture: Public portfolio website with landing sections, internal pages, and likely client-side transitions.
+Crawl Mode: unauthenticated
+Objective: Map major routes, sections, contact surfaces, downloadable assets, and user journeys.

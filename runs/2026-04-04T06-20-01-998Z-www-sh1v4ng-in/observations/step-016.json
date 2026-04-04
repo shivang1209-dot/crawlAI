@@ -1,0 +1,250 @@
+{
+  "timestamp": "2026-04-04T06:27:33.208Z",
+  "step": 16,
+  "url": "https://www.sh1v4ng.in/notes/security-blue-team",
+  "title": "Welcome | sh1v4ng",
+  "headings": [
+    "Security Blue Team Notes",
+    "##List of Learning Paths"
+  ],
+  "forms": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1)",
+      "method": "get",
+      "action": "https://www.sh1v4ng.in/notes/security-blue-team",
+      "fields": [
+        {
+          "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+          "type": "text",
+          "placeholder": "Search..."
+        }
+      ]
+    }
+  ],
+  "textExcerpt": "> sh1v4ng _ About Skills Writeups Blogs Notes CV Contact Notes / Security Blue Team Notes Security Blue Team Notes This page contains the important Notes for Security Blue Team Free Courses. ## List of Learning Paths Learning Path Name Number of Topics Description Intoduction to OSINT 17 Take SBT's Open-Source Intelligence (OSINT) training course, and gain a look into the world of intelligence gathering and exploitation for activities such as target information gathering, public exposure checks, and investigations by security teams and Law Enforcement entities. ← Back to notes > sh1v4ng _ _ GitHub LinkedIn shivangtiwari2415@gmail.com $ echo \"Open to Red Team Security Research and Security Engineering roles.\" > Open to Red Team Security Research and Security Engineering roles. $ uptime > Portfolio online since 2024 | Last updated: Mar 2026 \"No one is useless in this world who lightens the burdens of another.\" — Charles Dickens Considered a small donation if you found any of the walkthrough or blog posts helpful. Much appreciate :) Buy me a coffee © 2026 Shivang Tiwari. Built with Next.js. Hack the planet.",
+  "sameOriginLinks": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _",
+      "href": "https://www.sh1v4ng.in/"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "About",
+      "href": "https://www.sh1v4ng.in/#about"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "tagName": "a",
+      "role": "",
+      "text": "Skills",
+      "href": "https://www.sh1v4ng.in/#skills"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "tagName": "a",
+      "role": "",
+      "text": "Writeups",
+      "href": "https://www.sh1v4ng.in/writeups"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "tagName": "a",
+      "role": "",
+      "text": "Blogs",
+      "href": "https://www.sh1v4ng.in/blogs"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(5)",
+      "tagName": "a",
+      "role": "",
+      "text": "Notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(6)",
+      "tagName": "a",
+      "role": "",
+      "text": "CV",
+      "href": "https://www.sh1v4ng.in/cv"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "Notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > table:nth-of-type(1) > tbody:nth-of-type(1) > tr:nth-of-type(1) > td:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "Intoduction to OSINT",
+      "href": "https://www.sh1v4ng.in/notes/security-blue-team-osint"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "← Back to notes",
+      "href": "https://www.sh1v4ng.in/notes"
+    },
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > footer:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "tagName": "a",
+      "role": "",
+      "text": "> sh1v4ng _ _",
+      "href": "https://www.sh1v4ng.in/"
+    }
+  ],
+  "buttons": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+      "tagName": "button",
+      "role": "",
+      "text": ""
+    }
+  ],
+  "inputs": [
+    {
+      "selector": "html > body:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > form:nth-of-type(1) > input:nth-of-type(1)",
+      "tagName": "input",
+      "role": "",
+      "text": "",
+      "type": "text",
+      "placeholder": "Search..."
+    }
+  ],
+  "recentRequests": [
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/search?q=OSINT&_rsc=1e1sy"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/search?q=OSINT&_rsc=1rnl2"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/notes?_rsc=ly12l"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/notes?_rsc=6i8xl"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/notes?_rsc=1gbyn"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/cv?_rsc=ly12l"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/search/page-fc1e098f308b845b.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/cv?_rsc=1al61"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/cv?_rsc=11yl2"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=ly12l"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=1fjrz"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/blogs?_rsc=1fs1q"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/480-f40cf0f90fc0247e.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/cv/page-436dd88bd1fbf6c7.js"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=ly12l"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=1eqvi"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/writeups?_rsc=1im72"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/?_rsc=ly12l"
+    },
+    {
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/?_rsc=9am2b"
+    },
+    {
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "https://www.sh1v4ng.in/_next/static/chunks/app/page-983629204f9c544d.js"
+    }
+  ],
+  "spaSignals": [
+    "nextjs",
+    "bundled-js",
+    "history-navigation"
+  ],
+  "screenshotPath": "/Users/sh1v4ng/crawlAI/runs/2026-04-04T06-20-01-998Z-www-sh1v4ng-in/screenshots/step-016.png"
+}

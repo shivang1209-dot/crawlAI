@@ -1,0 +1,832 @@
+{
+  "edges": [
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/#about",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/#skills",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/blogs",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/notes",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/cv",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/Shivang_Tiwari_CV.pdf",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Attack%20Surface%20Reduction",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Vulnerability%20Chaining",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=API%20Fuzzing",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Cloud%20Enumeration",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Privilege%20Escalation",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Lateral%20Movement",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=OSINT%20%26%20Recon",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Payload%20Crafting",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=WAF%20Bypass",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Auth%20Bypass",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=SSRF%20%2F%20CSRF",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=RCE",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups/tryhackme/nonamectf",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=TryHackMe",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=CTF",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Boot2Root",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups/tryhackme/corp-website",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=Love%20At%20First%20Breach",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?q=LABCTF",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups/tryhackme/cupidbot",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups/tryhackme/cupids-matchmaker",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/blogs/a-phishing-tale",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/cv?_rsc=1t2xo",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/cv?_rsc=7mq3u",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/notes?_rsc=1pn8p",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/notes?_rsc=1e15t",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/notes?_rsc=fk67i",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/blogs?_rsc=1pn8p",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/blogs?_rsc=1yc2h",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/app/cv/page-436dd88bd1fbf6c7.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/blogs?_rsc=qn0i0",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/app/notes/page-519282b4965d4224.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups?_rsc=1pn8p",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups?_rsc=190r7",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups?_rsc=ghq5y",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/app/blogs/page-519282b4965d4224.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/?_rsc=1pn8p",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/?_rsc=ivliq",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?_rsc=1pn8p",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?_rsc=1a6ji",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/search?_rsc=14mob",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/app/search/page-fc1e098f308b845b.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/",
+      "to": "https://www.sh1v4ng.in/writeups",
+      "kind": "executed",
+      "via": "navigate"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/writeups",
+      "to": "https://www.sh1v4ng.in/blogs",
+      "kind": "executed",
+      "via": "navigate"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/blogs",
+      "to": "https://www.sh1v4ng.in/notes",
+      "kind": "executed",
+      "via": "navigate"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/#about",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/#skills",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/writeups",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/blogs",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/cv",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/apisec",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/aws-security",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/cyberprofessional",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoftlearn",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/poctf",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/portswigger",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/powershell",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/security-blue-team",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/api-security-api-security-apisec",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=API",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=Application%20Programming%20Interface",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/google-cybersecurity-professional-tools",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=Linux",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoft-learn-python",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=Python",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/google-cybersecurity-professional-network",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=Networking",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoft-learn-genai",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=GenAI",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoft-learn-startup",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=Startups",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoft-learn-aibusiness",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=AI",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoft-learn-aifundamentals",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoft-learn-cloud",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?q=Cloud%20Computing",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/css/63e67f1ef4e1c047.css",
+      "kind": "discovered",
+      "via": "stylesheet"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/webpack-5665452d57c0b491.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/36736f95-4a093a4000e43a89.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/656-9d9f251682de92f8.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/main-app-c0a4c16daf44048f.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/app/layout-559fcda6818b75d0.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/992-b4321c29024c3826.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/app/notes/page-519282b4965d4224.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/_vercel/insights/script.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/search?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/security-blue-team?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/powershell?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/portswigger?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/poctf?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/assets/images/portswigger.png",
+      "kind": "discovered",
+      "via": "image"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/microsoftlearn?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/assets/images/security-blue-team.png",
+      "kind": "discovered",
+      "via": "image"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/cyberprofessional?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/assets/images/powershell.jpg",
+      "kind": "discovered",
+      "via": "image"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/notes/aws-security?_rsc=1806o",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/notes",
+      "to": "https://www.sh1v4ng.in/writeups",
+      "kind": "executed",
+      "via": "navigate"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/blogs",
+      "to": "https://www.sh1v4ng.in/cv",
+      "kind": "executed",
+      "via": "navigate"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/#about",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/#skills",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/writeups",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/blogs",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/notes",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/cv",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/cv#events",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/Shivang_Tiwari_CV.pdf",
+      "kind": "discovered",
+      "via": "link"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/assets/tech-logos/wireshark.svg",
+      "kind": "discovered",
+      "via": "image"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/search?_rsc=eqsip",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/cv?_rsc=eqsip",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/notes?_rsc=eqsip",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/blogs?_rsc=eqsip",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/_vercel/insights/script.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/writeups?_rsc=eqsip",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/?_rsc=eqsip",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/cv?_rsc=7uv4y",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/cv?_rsc=tqoh5",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/cv?_rsc=1jz84",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/cv?_rsc=1yuof",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/notes?_rsc=7uv4y",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/notes?_rsc=4g1e2",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/notes?_rsc=13v0n",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/blogs?_rsc=7uv4y",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/blogs?_rsc=nre9q",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/_next/static/chunks/app/notes/page-519282b4965d4224.js",
+      "kind": "discovered",
+      "via": "script"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/blogs?_rsc=tk6ck",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/writeups?_rsc=7uv4y",
+      "kind": "discovered",
+      "via": "fetch"
+    },
+    {
+      "from": "https://www.sh1v4ng.in/cv",
+      "to": "https://www.sh1v4ng.in/writeups",
+      "kind": "executed",
+      "via": "click"
+    }
+  ]
+}
