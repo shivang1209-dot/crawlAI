@@ -37,8 +37,8 @@ function scoreCandidate(candidate, credentialKey, credentialValue) {
     }
     return score;
 }
-export async function buildLoginPlan(page, brief) {
-    const candidates = await page.evaluate(() => {
+export async function gatherLoginFieldCandidates(page) {
+    return page.evaluate(() => {
         function cssPath(element) {
             if (element.id) {
                 return `#${CSS.escape(element.id)}`;
@@ -59,11 +59,32 @@ export async function buildLoginPlan(page, brief) {
             }
             return parts.join(" > ");
         }
-        return Array.from(document.querySelectorAll("input, textarea, select")).map((element) => {
+        function isLikelyVisible(el) {
+            if (!(el instanceof HTMLElement)) {
+                return false;
+            }
+            const t = (el.getAttribute("type") || "").toLowerCase();
+            if (t === "hidden" || t === "submit" || t === "button") {
+                return false;
+            }
+            const rect = el.getBoundingClientRect();
+            if (rect.width < 2 && rect.height < 2) {
+                return false;
+            }
+            const style = window.getComputedStyle(el);
+            if (style.visibility === "hidden" || style.display === "none" || style.opacity === "0") {
+                return false;
+            }
+            return true;
+        }
+        return Array.from(document.querySelectorAll("input, textarea, select"))
+            .filter(isLikelyVisible)
+            .map((element) => {
             const field = element;
             const id = field.getAttribute("id");
-            const label = id && document.querySelector(`label[for="${CSS.escape(id)}"]`)
-                ? document.querySelector(`label[for="${CSS.escape(id)}"]`).innerText
+            const label = id
+                ? document.querySelector(`label[for="${CSS.escape(id)}"]`)
+                    ?.innerText ?? ""
                 : field.closest("label")?.textContent ?? "";
             return {
                 selector: cssPath(element),
@@ -75,9 +96,11 @@ export async function buildLoginPlan(page, brief) {
             };
         });
     });
+}
+export function buildLoginPlanFromHeuristic(candidates, credentials) {
     const assignments = new Map();
     const steps = [];
-    for (const [credentialKey, credentialValue] of Object.entries(brief.credentials)) {
+    for (const [credentialKey, credentialValue] of Object.entries(credentials)) {
         const rankedCandidates = [...candidates]
             .map((candidate) => ({
             candidate,
@@ -97,4 +120,56 @@ export async function buildLoginPlan(page, brief) {
         steps.push(step);
     }
     return steps;
+}
+function allowedSelectorSet(candidates) {
+    return new Set(candidates.map((c) => c.selector));
+}
+export function validateLoginFillsAgainstFields(fills, candidates) {
+    const allow = allowedSelectorSet(candidates);
+    const out = [];
+    const seen = new Set();
+    for (const fill of fills) {
+        if (!fill.selector || typeof fill.value !== "string") {
+            continue;
+        }
+        if (!allow.has(fill.selector) || seen.has(fill.selector)) {
+            continue;
+        }
+        seen.add(fill.selector);
+        out.push({ selector: fill.selector, value: fill.value });
+    }
+    return out;
+}
+export async function resolveLoginPlan(page, brief, planner) {
+    await page.waitForTimeout(1500);
+    let candidates = await gatherLoginFieldCandidates(page);
+    if (candidates.length === 0) {
+        await page.waitForTimeout(2500);
+        candidates = await gatherLoginFieldCandidates(page);
+    }
+    const prompt = brief.credentialsPrompt?.trim();
+    if (prompt) {
+        if (!planner) {
+            throw new Error("A credentials prompt requires an LLM login planner.");
+        }
+        const fromModel = await planner.planLoginFill({
+            credentialsPrompt: prompt,
+            applicationDescription: brief.applicationDescription,
+            loginPageUrl: page.url(),
+            fields: candidates,
+        });
+        const valid = validateLoginFillsAgainstFields(fromModel, candidates);
+        if (valid.length > 0) {
+            return valid;
+        }
+    }
+    if (Object.keys(brief.credentials).length > 0) {
+        return buildLoginPlanFromHeuristic(candidates, brief.credentials);
+    }
+    return [];
+}
+/** @deprecated Prefer resolveLoginPlan + gatherLoginFieldCandidates */
+export async function buildLoginPlan(page, brief) {
+    const candidates = await gatherLoginFieldCandidates(page);
+    return buildLoginPlanFromHeuristic(candidates, brief.credentials);
 }

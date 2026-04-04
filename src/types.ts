@@ -5,7 +5,10 @@ export interface CrawlBrief {
   applicationDescription: string;
   crawlMode: CrawlMode;
   loginUrl?: string;
+  /** Legacy key/value hints; optional if credentialsPrompt is set. */
   credentials: Record<string, string>;
+  /** Natural-language login details; mapped to fields on the login page via the planner. */
+  credentialsPrompt?: string;
   objective: string;
   postLoginUrl?: string;
   postLoginSelector?: string;
@@ -115,6 +118,8 @@ export interface SessionState {
   discoveredUrls: string[];
   /** Canonical page URLs we have loaded in the browser (see utils/urlCoverage). */
   visitedCanonicalUrls?: string[];
+  /** Canonical URLs skipped after repeated navigation failures. */
+  abandonedNavigationCanonicalUrls?: string[];
   facts: string[];
   actionLog: string[];
   routeEdges: RouteEdge[];

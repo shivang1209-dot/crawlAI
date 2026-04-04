@@ -1,9 +1,10 @@
 import { access } from "node:fs/promises";
 import path from "node:path";
 import { chromium, } from "playwright";
-import { DEFAULT_HEADLESS, DEFAULT_NAVIGATION_TIMEOUT_MS, DEFAULT_POST_ACTION_SETTLE_MS, } from "../config.js";
+import { DEFAULT_HEADLESS, DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS, DEFAULT_LOGIN_HASH_WAIT_MS, DEFAULT_LOGIN_POST_SUBMIT_WAIT_MS, DEFAULT_NAVIGATION_TIMEOUT_MS, DEFAULT_POST_ACTION_SETTLE_MS, } from "../config.js";
 import { ensureDir } from "../utils/fs.js";
-import { buildLoginPlan } from "./auth.js";
+import { logWarn } from "../utils/logger.js";
+import { resolveLoginPlan } from "./auth.js";
 function normalizeUrl(url, base) {
     return new URL(url, base).toString();
 }
@@ -24,6 +25,7 @@ export class BrowserRuntime {
     screenshotsDir;
     authStatePath;
     resumeState;
+    loginPlanner;
     allowedOrigins = new Set();
     recentRequests = [];
     recentResponses = new Map();
@@ -33,6 +35,7 @@ export class BrowserRuntime {
         this.screenshotsDir = options.screenshotsDir;
         this.authStatePath = options.authStatePath;
         this.resumeState = options.resumeState;
+        this.loginPlanner = options.loginPlanner;
         this.allowedOrigins.add(new URL(options.brief.targetUrl).origin);
         if (options.brief.loginUrl) {
             this.allowedOrigins.add(new URL(options.brief.loginUrl).origin);
@@ -311,33 +314,91 @@ export class BrowserRuntime {
         if (!this.brief.loginUrl) {
             throw new Error("Authenticated crawl requires a login URL.");
         }
-        if (Object.keys(this.brief.credentials).length === 0) {
-            throw new Error("Authenticated crawl requires credentials.");
+        const hasPrompt = (this.brief.credentialsPrompt?.trim() ?? "").length > 0;
+        const hasCredentialKeys = Object.keys(this.brief.credentials).length > 0;
+        if (!hasPrompt && !hasCredentialKeys) {
+            throw new Error("Authenticated mode requires a credentials prompt or key/value credentials in the brief.");
         }
-        await this.page.goto(this.brief.loginUrl, { waitUntil: "domcontentloaded" });
-        const loginPlan = await buildLoginPlan(this.page, this.brief);
-        if (loginPlan.length === 0) {
-            throw new Error("Could not match credentials to login form fields.");
+        if (hasPrompt && !this.loginPlanner) {
+            throw new Error("Authenticated crawl with a credentials prompt requires a login planner (LLM).");
         }
-        for (const step of loginPlan) {
-            await this.page.locator(step.selector).first().fill(step.value);
+        for (let attempt = 1; attempt <= DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS; attempt += 1) {
+            if (attempt > 1) {
+                logWarn(`Login attempt ${String(attempt)}/${String(DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS)} (post-login check or form mapping failed previously).`);
+            }
+            await this.page.goto(this.brief.loginUrl, { waitUntil: "domcontentloaded" });
+            await this.page.waitForLoadState("networkidle", { timeout: 12_000 }).catch(() => {
+                /* SPAs may never go fully idle; ignore */
+            });
+            await this.page.waitForTimeout(800);
+            const loginPlan = await resolveLoginPlan(this.page, this.brief, this.loginPlanner);
+            if (loginPlan.length === 0) {
+                if (attempt === DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS) {
+                    throw new Error("Could not map credentials to login form fields. Check the login URL, try a clearer credentials prompt, or add post-login URL/selector.");
+                }
+                logWarn("No login field mapping; retrying after short wait.");
+                await this.page.waitForTimeout(1500 * attempt);
+                continue;
+            }
+            for (const step of loginPlan) {
+                await this.page.locator(step.selector).first().fill(step.value, { timeout: 15_000 });
+            }
+            const submitButton = this.page
+                .locator("button[type=submit], input[type=submit], button:has-text('Sign in'), button:has-text('Sign In'), button:has-text('Log in'), button:has-text('Login'), button:has-text('Submit')")
+                .first();
+            if ((await submitButton.count()) > 0) {
+                await submitButton.click();
+            }
+            else {
+                await this.page.keyboard.press("Enter");
+            }
+            await this.page.waitForLoadState("domcontentloaded").catch(() => {
+                /* navigation may be in-app only */
+            });
+            await this.page.waitForTimeout(DEFAULT_LOGIN_POST_SUBMIT_WAIT_MS);
+            await this.waitForLoginHashToLeaveRoute();
+            if (await this.isAuthenticated()) {
+                this.authSatisfied = true;
+                await this.context.storageState({ path: this.authStatePath });
+                return;
+            }
+            logWarn(`Post-login check failed (attempt ${String(attempt)}/${String(DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS)}); URL: ${this.page.url()}`);
+            if (attempt < DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS) {
+                await this.page.waitForTimeout(1000 * attempt);
+            }
         }
-        const submitButton = this.page
-            .locator("button[type=submit], input[type=submit], button:has-text('Sign in'), button:has-text('Log in'), button:has-text('Login')")
-            .first();
-        if ((await submitButton.count()) > 0) {
-            await submitButton.click();
+        throw new Error([
+            "Login did not succeed after",
+            String(DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS),
+            "attempts. Set post-login URL prefix or a visible CSS selector, or confirm credentials / server URL.",
+        ].join(" "));
+    }
+    async waitForLoginHashToLeaveRoute() {
+        if (!this.page || !this.brief.loginUrl) {
+            return;
         }
-        else {
-            await this.page.keyboard.press("Enter");
+        let loginHashRoute = "";
+        try {
+            const loginRef = new URL(this.brief.loginUrl);
+            loginHashRoute = loginRef.hash.replace(/^#\/?/, "").split("?")[0].toLowerCase();
         }
-        await this.page.waitForLoadState("domcontentloaded");
-        await this.page.waitForTimeout(2500);
-        if (!(await this.isAuthenticated())) {
-            throw new Error("Login flow completed but post-login checks did not pass. Provide a post-login URL or selector if needed.");
+        catch {
+            return;
         }
-        this.authSatisfied = true;
-        await this.context.storageState({ path: this.authStatePath });
+        if (!loginHashRoute.includes("login")) {
+            return;
+        }
+        await this.page
+            .waitForFunction((stayOn) => {
+            const h = window.location.hash.replace(/^#\/?/, "").split("?")[0].toLowerCase();
+            if (!h) {
+                return true;
+            }
+            return h !== stayOn && !h.startsWith(`${stayOn}/`);
+        }, loginHashRoute, { timeout: DEFAULT_LOGIN_HASH_WAIT_MS })
+            .catch(() => {
+            /* Hash may not change on some apps; isAuthenticated() is authoritative */
+        });
     }
     async isAuthenticated() {
         if (!this.page) {
@@ -348,6 +409,22 @@ export class BrowserRuntime {
         }
         if (this.brief.postLoginUrl) {
             return this.page.url().startsWith(this.brief.postLoginUrl);
+        }
+        if (this.brief.loginUrl) {
+            try {
+                const loginRef = new URL(this.brief.loginUrl);
+                const loginHashRoute = loginRef.hash.replace(/^#\/?/, "").split("?")[0].toLowerCase();
+                if (loginHashRoute.includes("login")) {
+                    const curRef = new URL(this.page.url());
+                    const curRoute = curRef.hash.replace(/^#\/?/, "").split("?")[0].toLowerCase();
+                    if (curRoute === loginHashRoute || curRoute.startsWith(`${loginHashRoute}/`)) {
+                        return false;
+                    }
+                }
+            }
+            catch {
+                /* ignore malformed loginUrl */
+            }
         }
         const currentUrl = this.page.url().toLowerCase();
         if (this.brief.loginUrl && currentUrl.startsWith(this.brief.loginUrl.toLowerCase())) {

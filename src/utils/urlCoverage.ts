@@ -62,8 +62,10 @@ export function pickUnvisitedNavigationTargets(input: {
   discoveredRawUrls: readonly string[];
   visitedCanonical: ReadonlySet<string>;
   siteOrigin: string;
+  abandonedCanonical?: ReadonlySet<string>;
 }): string[] {
   const candidates = new Set<string>();
+  const skip = input.abandonedCanonical;
   for (const raw of input.discoveredRawUrls) {
     if (!isHtmlNavigationTarget(raw, input.siteOrigin)) {
       continue;
@@ -73,6 +75,9 @@ export function pickUnvisitedNavigationTargets(input: {
       continue;
     }
     if (input.visitedCanonical.has(c)) {
+      continue;
+    }
+    if (skip?.has(c)) {
       continue;
     }
     candidates.add(c);

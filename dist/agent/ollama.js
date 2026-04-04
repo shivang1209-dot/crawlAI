@@ -71,6 +71,37 @@ export class OllamaPlanner {
         ]);
         return response || "# Crawl report\n\nNo summary available.";
     }
+    async planLoginFill(context) {
+        const result = await this.runJsonPrompt([
+            {
+                role: "system",
+                content: [
+                    "You map the user's natural-language login instructions to HTML form fields.",
+                    'You receive JSON with "credentialsPrompt" (may include secrets), and "fields" — each field has selector, tagName, type, name, placeholder, label.',
+                    'Return strict JSON only: {"fills":[{"selector":"<exact selector from fields>","value":"..."}]}',
+                    "Use only selector strings copied exactly from fields[].selector.",
+                    "Fill username/login/email and password when the prompt provides them. Order fills: identifiers first, then password.",
+                    "Never invent values. If the prompt does not mention a value for a field, omit that field from fills.",
+                    "Treat Jellyfin, OAuth-like, and SPA login pages like normal forms — match by label, placeholder, name, type, and context.",
+                ].join("\n"),
+            },
+            {
+                role: "user",
+                content: JSON.stringify({
+                    applicationDescription: context.applicationDescription,
+                    loginPageUrl: context.loginPageUrl,
+                    credentialsPrompt: context.credentialsPrompt,
+                    fields: context.fields,
+                }, null, 2),
+            },
+        ]);
+        if (!Array.isArray(result.fills)) {
+            return [];
+        }
+        return result.fills
+            .filter((row) => typeof row.selector === "string" && typeof row.value === "string")
+            .map((row) => ({ selector: row.selector, value: row.value }));
+    }
     async runJsonPrompt(messages) {
         const endpoints = getCandidateEndpoints(this.config.baseUrl);
         let lastError = null;
