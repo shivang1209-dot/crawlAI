@@ -1,0 +1,32 @@
+{
+  "name": "crawlai",
+  "version": "0.1.0",
+  "description": "Agentic AI crawler for web applications powered by Playwright and Ollama.",
+  "type": "module",
+  "bin": {
+    "crawlai": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsc -p tsconfig.json && node dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": [
+    "crawler",
+    "ai",
+    "playwright",
+    "ollama",
+    "agent"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

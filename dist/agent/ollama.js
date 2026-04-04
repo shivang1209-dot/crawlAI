@@ -1,0 +1,141 @@
+import { OLLAMA_API_KEY, OLLAMA_CLOUD_BASE_URL, OLLAMA_LOCAL_BASE_URL, OLLAMA_MODEL, OLLAMA_PROVIDER, OLLAMA_REQUEST_TIMEOUT_MS, } from "../config.js";
+import { extractJsonFromText } from "../utils/json.js";
+function parseModelContent(response) {
+    if (typeof response.message?.content === "string") {
+        return response.message.content;
+    }
+    if (typeof response.choices?.[0]?.message?.content === "string") {
+        return response.choices[0].message.content;
+    }
+    if (typeof response.response === "string") {
+        return response.response;
+    }
+    return "";
+}
+function getCandidateEndpoints(baseUrl) {
+    const trimmed = baseUrl.replace(/\/+$/, "");
+    if (trimmed.endsWith("/api/chat") || trimmed.endsWith("/v1/chat/completions")) {
+        return [trimmed];
+    }
+    return [`${trimmed}/api/chat`, `${trimmed}/v1/chat/completions`];
+}
+export class OllamaPlanner {
+    config;
+    constructor(config) {
+        const provider = config?.provider ?? OLLAMA_PROVIDER;
+        this.config = {
+            provider,
+            model: config?.model ?? OLLAMA_MODEL,
+            baseUrl: config?.baseUrl ??
+                (provider === "local" ? OLLAMA_LOCAL_BASE_URL : OLLAMA_CLOUD_BASE_URL),
+            apiKey: config?.apiKey ?? OLLAMA_API_KEY,
+        };
+    }
+    async decide(context) {
+        const result = await this.runJsonPrompt([
+            {
+                role: "system",
+                content: [
+                    "You are an expert autonomous crawler for complex web applications and SPAs.",
+                    "Decide the next best browser actions using the current page state, recent network activity, and known routes.",
+                    "Stay within the target application unless authentication requires the login URL.",
+                    "Prefer selectors supplied in the observation and avoid repeating failed actions.",
+                    "Use at most 3 actions per turn.",
+                    "Coverage: prefer type \"navigate\" using URLs listed in coverageQueueHint (same-origin pages not yet visited).",
+                    "Do not set status to \"complete\" while coverageQueueHint is non-empty unless all are unreachable.",
+                    "If enough coverage has been achieved (coverageQueueHint empty and forms exercised), mark the run complete.",
+                    "Return strict JSON only with this shape:",
+                    '{"status":"continue|complete|blocked","confidence":0.0,"rationale":"...","summary":"...","extractedFacts":["..."],"actions":[{"type":"navigate","url":"https://..."},{"type":"click","selector":"..."},{"type":"back"},{"type":"fill","selector":"...","value":"..."},{"type":"select","selector":"...","value":"..."},{"type":"press","selector":"...","key":"Enter"},{"type":"scroll","pixels":700},{"type":"wait","ms":1500},{"type":"finish","reason":"..."}]}',
+                ].join("\n"),
+            },
+            {
+                role: "user",
+                content: JSON.stringify(context, null, 2),
+            },
+        ]);
+        if (!Array.isArray(result.actions)) {
+            throw new Error("Planner response missing actions array.");
+        }
+        return result;
+    }
+    async summarize(context) {
+        const response = await this.requestText([
+            {
+                role: "system",
+                content: "Write a concise markdown crawl report with sections: Goal, Coverage, Auth, Findings, Routes, Next steps.",
+            },
+            {
+                role: "user",
+                content: JSON.stringify(context, null, 2),
+            },
+        ]);
+        return response || "# Crawl report\n\nNo summary available.";
+    }
+    async runJsonPrompt(messages) {
+        const endpoints = getCandidateEndpoints(this.config.baseUrl);
+        let lastError = null;
+        for (const endpoint of endpoints) {
+            try {
+                const responseJson = await this.request(endpoint, messages, true);
+                const content = parseModelContent(responseJson).trim();
+                const parsed = extractJsonFromText(content);
+                if (parsed) {
+                    return parsed;
+                }
+                lastError = new Error("Model response was not valid JSON.");
+            }
+            catch (error) {
+                lastError = error instanceof Error ? error : new Error(String(error));
+            }
+        }
+        throw lastError ?? new Error("Ollama request failed.");
+    }
+    async requestText(messages) {
+        const endpoints = getCandidateEndpoints(this.config.baseUrl);
+        let lastError = null;
+        for (const endpoint of endpoints) {
+            try {
+                const responseJson = await this.request(endpoint, messages, false);
+                const content = parseModelContent(responseJson).trim();
+                if (content) {
+                    return content;
+                }
+            }
+            catch (error) {
+                lastError = error instanceof Error ? error : new Error(String(error));
+            }
+        }
+        throw lastError ?? new Error("Ollama text request failed.");
+    }
+    async request(endpoint, messages, expectJson) {
+        const headers = {
+            "Content-Type": "application/json",
+        };
+        if (this.config.apiKey) {
+            headers.Authorization = `Bearer ${this.config.apiKey}`;
+        }
+        const payload = {
+            model: this.config.model,
+            messages,
+            stream: false,
+        };
+        if (expectJson && endpoint.endsWith("/api/chat")) {
+            payload.format = "json";
+        }
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), OLLAMA_REQUEST_TIMEOUT_MS);
+        const response = await fetch(endpoint, {
+            method: "POST",
+            headers,
+            body: JSON.stringify(payload),
+            signal: controller.signal,
+        }).finally(() => {
+            clearTimeout(timeout);
+        });
+        if (!response.ok) {
+            const text = await response.text();
+            throw new Error(`Ollama ${this.config.provider} request failed (${response.status}): ${text.slice(0, 250)}`);
+        }
+        return (await response.json());
+    }
+}
