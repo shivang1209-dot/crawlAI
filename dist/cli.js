@@ -70,6 +70,17 @@ function parseStructuredBrief(inputText) {
             if (key === "application type/architecture") {
                 partial.applicationDescription = value;
             }
+            if (key === "proxy server")
+                partial.proxyServer = value;
+            if (key === "ignore https errors") {
+                partial.ignoreHttpsErrors = /^(1|true|yes|on)$/i.test(value);
+            }
+            if (key === "max runtime seconds") {
+                const seconds = Number.parseInt(value, 10);
+                if (Number.isFinite(seconds) && seconds > 0) {
+                    partial.maxRuntimeMs = seconds * 1000;
+                }
+            }
             if (key === "crawl mode") {
                 partial.crawlMode = value.toLowerCase();
             }
@@ -147,6 +158,9 @@ async function mergeWithInteractiveFallback(partial, sessionFile) {
             targetUrl,
             applicationDescription,
             crawlMode,
+            proxyServer: partial.proxyServer,
+            ignoreHttpsErrors: partial.ignoreHttpsErrors,
+            maxRuntimeMs: partial.maxRuntimeMs,
             loginUrl,
             credentials: authSecrets.credentials,
             credentialsPrompt: authSecrets.credentialsPrompt,

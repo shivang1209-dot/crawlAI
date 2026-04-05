@@ -10,6 +10,10 @@ export const DEFAULT_POLL_INTERVAL_MS = toNumber(
   process.env.CRAWLAI_POLL_INTERVAL_MS,
   2_000,
 );
+export const DEFAULT_MAX_RUNTIME_MS = toNumber(
+  process.env.CRAWLAI_MAX_RUNTIME_MS,
+  300_000,
+);
 export const DEFAULT_POST_ACTION_SETTLE_MS = toNumber(
   process.env.CRAWLAI_POST_ACTION_SETTLE_MS,
   500,

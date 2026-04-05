@@ -1,4 +1,4 @@
-import { DEFAULT_ACTION_MAX_ATTEMPTS, DEFAULT_COVERAGE_QUEUE_HINT_LIMIT, DEFAULT_MAX_STEPS, DEFAULT_PLANNER_MAX_ATTEMPTS, DEFAULT_POLL_INTERVAL_MS, } from "./config.js";
+import { DEFAULT_ACTION_MAX_ATTEMPTS, DEFAULT_COVERAGE_QUEUE_HINT_LIMIT, DEFAULT_MAX_STEPS, DEFAULT_MAX_RUNTIME_MS, DEFAULT_PLANNER_MAX_ATTEMPTS, DEFAULT_POLL_INTERVAL_MS, } from "./config.js";
 import { OllamaPlanner } from "./agent/ollama.js";
 import { BrowserRuntime } from "./runtime/browser.js";
 import { CrawlSession } from "./runtime/session.js";
@@ -57,6 +57,10 @@ export async function runCrawl(options) {
         runDir: resumeTarget?.runDir,
         state: resumeTarget?.state,
     });
+    const maxRuntimeMs = typeof brief.maxRuntimeMs === "number" && brief.maxRuntimeMs > 0
+        ? brief.maxRuntimeMs
+        : DEFAULT_MAX_RUNTIME_MS;
+    const runStartedAt = Date.now();
     const runtime = new BrowserRuntime({
         brief,
         screenshotsDir: session.screenshotsDir,
@@ -70,6 +74,10 @@ export async function runCrawl(options) {
         const startStep = session.getNextStepNumber();
         const endStep = startStep + DEFAULT_MAX_STEPS - 1;
         for (let step = startStep; step <= endStep; step += 1) {
+            if (Date.now() - runStartedAt >= maxRuntimeMs) {
+                logInfo(`Reached max runtime of ${String(Math.round(maxRuntimeMs / 1000))}s; finalizing crawl.`);
+                break;
+            }
             try {
                 const startedAt = Date.now();
                 logInfo(`Capturing observation for step ${step}.`);
@@ -175,7 +183,8 @@ export async function runCrawl(options) {
                     logInfo(`Planner suggested complete but ${String(remaining.length)} page(s) remain; continuing.`);
                 }
                 const elapsed = Date.now() - startedAt;
-                const remainder = DEFAULT_POLL_INTERVAL_MS - elapsed;
+                const remainingBudget = maxRuntimeMs - (Date.now() - runStartedAt);
+                const remainder = Math.min(DEFAULT_POLL_INTERVAL_MS - elapsed, remainingBudget);
                 if (remainder > 0) {
                     logInfo(`Waiting ${Math.ceil(remainder / 1000)}s before the next poll.`);
                     await sleep(remainder);

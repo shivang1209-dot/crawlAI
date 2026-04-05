@@ -84,9 +84,13 @@ export class BrowserRuntime {
     const storageState =
       (await fileExists(this.authStatePath)) ? this.authStatePath : undefined;
 
-    this.browser = await chromium.launch({ headless: DEFAULT_HEADLESS });
+    this.browser = await chromium.launch({
+      headless: DEFAULT_HEADLESS,
+      proxy: this.brief.proxyServer ? { server: this.brief.proxyServer } : undefined,
+    });
     this.context = await this.browser.newContext({
       storageState,
+      ignoreHTTPSErrors: Boolean(this.brief.ignoreHttpsErrors),
     });
     this.context.setDefaultNavigationTimeout(DEFAULT_NAVIGATION_TIMEOUT_MS);
     this.page = await this.context.newPage();

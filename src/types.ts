@@ -4,6 +4,12 @@ export interface CrawlBrief {
   targetUrl: string;
   applicationDescription: string;
   crawlMode: CrawlMode;
+  /** Optional browser proxy (for example http://127.0.0.1:8080 when running through ZAP). */
+  proxyServer?: string;
+  /** Ignore TLS errors when intercepting HTTPS through a proxy such as ZAP. */
+  ignoreHttpsErrors?: boolean;
+  /** Maximum wall-clock runtime for the crawl. */
+  maxRuntimeMs?: number;
   loginUrl?: string;
   /** Legacy key/value hints; optional if credentialsPrompt is set. */
   credentials: Record<string, string>;

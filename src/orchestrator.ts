@@ -2,6 +2,7 @@ import {
   DEFAULT_ACTION_MAX_ATTEMPTS,
   DEFAULT_COVERAGE_QUEUE_HINT_LIMIT,
   DEFAULT_MAX_STEPS,
+  DEFAULT_MAX_RUNTIME_MS,
   DEFAULT_PLANNER_MAX_ATTEMPTS,
   DEFAULT_POLL_INTERVAL_MS,
 } from "./config.js";
@@ -105,6 +106,11 @@ export async function runCrawl(options: RunCrawlOptions): Promise<CrawlSession> 
     runDir: resumeTarget?.runDir,
     state: resumeTarget?.state,
   });
+  const maxRuntimeMs =
+    typeof brief.maxRuntimeMs === "number" && brief.maxRuntimeMs > 0
+      ? brief.maxRuntimeMs
+      : DEFAULT_MAX_RUNTIME_MS;
+  const runStartedAt = Date.now();
 
   const runtime = new BrowserRuntime({
     brief,
@@ -126,6 +132,13 @@ export async function runCrawl(options: RunCrawlOptions): Promise<CrawlSession> 
       step <= endStep;
       step += 1
     ) {
+      if (Date.now() - runStartedAt >= maxRuntimeMs) {
+        logInfo(
+          `Reached max runtime of ${String(Math.round(maxRuntimeMs / 1000))}s; finalizing crawl.`,
+        );
+        break;
+      }
+
       try {
         const startedAt = Date.now();
 
@@ -252,7 +265,8 @@ export async function runCrawl(options: RunCrawlOptions): Promise<CrawlSession> 
         }
 
         const elapsed = Date.now() - startedAt;
-        const remainder = DEFAULT_POLL_INTERVAL_MS - elapsed;
+        const remainingBudget = maxRuntimeMs - (Date.now() - runStartedAt);
+        const remainder = Math.min(DEFAULT_POLL_INTERVAL_MS - elapsed, remainingBudget);
         if (remainder > 0) {
           logInfo(`Waiting ${Math.ceil(remainder / 1000)}s before the next poll.`);
           await sleep(remainder);

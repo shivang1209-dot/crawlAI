@@ -4,6 +4,7 @@ function toNumber(input, fallback) {
 }
 export const DEFAULT_MAX_STEPS = toNumber(process.env.CRAWLAI_MAX_STEPS, 250);
 export const DEFAULT_POLL_INTERVAL_MS = toNumber(process.env.CRAWLAI_POLL_INTERVAL_MS, 2_000);
+export const DEFAULT_MAX_RUNTIME_MS = toNumber(process.env.CRAWLAI_MAX_RUNTIME_MS, 300_000);
 export const DEFAULT_POST_ACTION_SETTLE_MS = toNumber(process.env.CRAWLAI_POST_ACTION_SETTLE_MS, 500);
 /** Max URLs from the discovery set shown to the planner (smaller = faster LLM calls). */
 export const DEFAULT_COVERAGE_QUEUE_HINT_LIMIT = toNumber(process.env.CRAWLAI_COVERAGE_QUEUE_HINT_LIMIT, 40);
