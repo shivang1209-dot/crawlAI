@@ -13,6 +13,11 @@ export interface CrawlBrief {
   postLoginUrl?: string;
   postLoginSelector?: string;
   sessionFile?: string;
+  /**
+   * Additional hostnames or origins to treat as in-scope (e.g. CDN app, API gateway on another domain).
+   * Each entry can be a hostname (`api.example.com`), `host:port`, or full URL — see utils/origins.ts.
+   */
+  allowedExtraHosts?: string[];
 }
 
 export interface ActionableElement {

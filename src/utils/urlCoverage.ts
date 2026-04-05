@@ -29,14 +29,18 @@ export function resolveHref(href: string, base: string): string {
   return new URL(href, base).toString();
 }
 
+/** @deprecated Use allowedOriginsFromBrief + isHtmlNavigationTarget(url, origins). */
 export function siteOriginFromBriefTarget(targetUrl: string): string {
   return new URL(targetUrl).origin;
 }
 
-export function isHtmlNavigationTarget(url: string, siteOrigin: string): boolean {
+export function isHtmlNavigationTarget(
+  url: string,
+  allowedOrigins: ReadonlySet<string>,
+): boolean {
   try {
     const u = new URL(url);
-    if (u.origin !== siteOrigin) {
+    if (!allowedOrigins.has(u.origin)) {
       return false;
     }
     const p = u.pathname.toLowerCase();
@@ -61,17 +65,17 @@ export function sortUrlsForCoverageQueue(urls: readonly string[]): string[] {
 export function pickUnvisitedNavigationTargets(input: {
   discoveredRawUrls: readonly string[];
   visitedCanonical: ReadonlySet<string>;
-  siteOrigin: string;
+  allowedOrigins: ReadonlySet<string>;
   abandonedCanonical?: ReadonlySet<string>;
 }): string[] {
   const candidates = new Set<string>();
   const skip = input.abandonedCanonical;
   for (const raw of input.discoveredRawUrls) {
-    if (!isHtmlNavigationTarget(raw, input.siteOrigin)) {
+    if (!isHtmlNavigationTarget(raw, input.allowedOrigins)) {
       continue;
     }
     const c = canonicalizePageUrl(raw);
-    if (!isHtmlNavigationTarget(c, input.siteOrigin)) {
+    if (!isHtmlNavigationTarget(c, input.allowedOrigins)) {
       continue;
     }
     if (input.visitedCanonical.has(c)) {

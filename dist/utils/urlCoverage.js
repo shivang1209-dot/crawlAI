@@ -25,13 +25,14 @@ export function canonicalizePageUrl(url) {
 export function resolveHref(href, base) {
     return new URL(href, base).toString();
 }
+/** @deprecated Use allowedOriginsFromBrief + isHtmlNavigationTarget(url, origins). */
 export function siteOriginFromBriefTarget(targetUrl) {
     return new URL(targetUrl).origin;
 }
-export function isHtmlNavigationTarget(url, siteOrigin) {
+export function isHtmlNavigationTarget(url, allowedOrigins) {
     try {
         const u = new URL(url);
-        if (u.origin !== siteOrigin) {
+        if (!allowedOrigins.has(u.origin)) {
             return false;
         }
         const p = u.pathname.toLowerCase();
@@ -56,11 +57,11 @@ export function pickUnvisitedNavigationTargets(input) {
     const candidates = new Set();
     const skip = input.abandonedCanonical;
     for (const raw of input.discoveredRawUrls) {
-        if (!isHtmlNavigationTarget(raw, input.siteOrigin)) {
+        if (!isHtmlNavigationTarget(raw, input.allowedOrigins)) {
             continue;
         }
         const c = canonicalizePageUrl(raw);
-        if (!isHtmlNavigationTarget(c, input.siteOrigin)) {
+        if (!isHtmlNavigationTarget(c, input.allowedOrigins)) {
             continue;
         }
         if (input.visitedCanonical.has(c)) {

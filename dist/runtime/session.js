@@ -3,7 +3,8 @@ import path from "node:path";
 import { appendNdjson, ensureDir, slugify, writeJson } from "../utils/fs.js";
 import { safeJsonParse } from "../utils/json.js";
 import { buildMermaidGraph, dedupeRouteEdges } from "../utils/routeGraph.js";
-import { canonicalizePageUrl, isHtmlNavigationTarget, pickUnvisitedNavigationTargets, siteOriginFromBriefTarget, } from "../utils/urlCoverage.js";
+import { allowedOriginsFromBrief } from "../utils/origins.js";
+import { canonicalizePageUrl, isHtmlNavigationTarget, pickUnvisitedNavigationTargets, } from "../utils/urlCoverage.js";
 export class CrawlSession {
     runDir;
     observationsDir;
@@ -87,7 +88,7 @@ export class CrawlSession {
         };
     }
     async recordObservation(observation) {
-        const origin = siteOriginFromBriefTarget(this.brief.targetUrl);
+        const allowedOrigins = allowedOriginsFromBrief(this.brief);
         this.stepsExecuted = Math.max(this.stepsExecuted, observation.step);
         this.lastUrl = observation.url;
         this.discoveredUrls.add(observation.url);
@@ -99,7 +100,7 @@ export class CrawlSession {
             if (link.href === observation.url) {
                 continue;
             }
-            if (!isHtmlNavigationTarget(link.href, origin)) {
+            if (!isHtmlNavigationTarget(link.href, allowedOrigins)) {
                 continue;
             }
             this.discoveredUrls.add(link.href);
@@ -114,7 +115,7 @@ export class CrawlSession {
             if (request.url === observation.url) {
                 continue;
             }
-            if (!isHtmlNavigationTarget(request.url, origin)) {
+            if (!isHtmlNavigationTarget(request.url, allowedOrigins)) {
                 continue;
             }
             this.discoveredUrls.add(request.url);
@@ -188,7 +189,7 @@ export class CrawlSession {
         return pickUnvisitedNavigationTargets({
             discoveredRawUrls: this.getDiscoveredUrls(),
             visitedCanonical: this.visitedCanonical,
-            siteOrigin: siteOriginFromBriefTarget(this.brief.targetUrl),
+            allowedOrigins: allowedOriginsFromBrief(this.brief),
             abandonedCanonical: this.abandonedNavigationCanonical,
         });
     }
@@ -224,10 +225,10 @@ export class CrawlSession {
         await writeFile(this.graphMermaidFile, buildMermaidGraph(edges), "utf8");
     }
     seedVisitedFromLegacyResumeState(state) {
-        const origin = siteOriginFromBriefTarget(this.brief.targetUrl);
+        const allowedOrigins = allowedOriginsFromBrief(this.brief);
         this.visitedCanonical.add(canonicalizePageUrl(state.lastUrl));
         for (const edge of state.routeEdges) {
-            if (edge.kind === "executed" && isHtmlNavigationTarget(edge.to, origin)) {
+            if (edge.kind === "executed" && isHtmlNavigationTarget(edge.to, allowedOrigins)) {
                 this.visitedCanonical.add(canonicalizePageUrl(edge.to));
             }
         }

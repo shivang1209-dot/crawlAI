@@ -40,6 +40,10 @@ export function parseArgs(argv: string[]): CliArgs {
   };
 }
 
+function dedupeExtraHosts(entries: string[]): string[] {
+  return [...new Set(entries.map((s) => s.trim()).filter(Boolean))];
+}
+
 export function printHelp(): void {
   console.log(`crawlai
 
@@ -49,6 +53,8 @@ Usage:
   crawlai run --resume ./runs/2026-...
   crawlai run --session-file ./session.json
   crawlai help
+
+Brief file may include "Extra allowed hosts: host1, https://host2" for multi-domain crawls.
 `);
 }
 
@@ -106,6 +112,14 @@ function parseStructuredBrief(inputText: string): Partial<CrawlBrief> {
       if (key === "objective") partial.objective = value;
       if (key === "credentials prompt" || key === "login credentials") {
         partial.credentialsPrompt = value;
+        continue;
+      }
+      if (
+        key === "extra allowed hosts" ||
+        key === "allowed extra hosts" ||
+        key === "additional hosts"
+      ) {
+        partial.allowedExtraHosts = value.split(/[,;]\s*/).map((s) => s.trim()).filter(Boolean);
         continue;
       }
       if (key === "credentials") inCredentials = true;
@@ -179,6 +193,17 @@ async function mergeWithInteractiveFallback(
             undefined)
         : undefined;
 
+    const extraHostsAnswer = await askOptional(
+      rl,
+      "Extra allowed hosts (comma-separated hostnames or full URLs, optional): ",
+    );
+    const allowedExtraHosts = dedupeExtraHosts([
+      ...(partial.allowedExtraHosts ?? []),
+      ...(extraHostsAnswer
+        ? extraHostsAnswer.split(/[,;]\s*/).map((s) => s.trim()).filter(Boolean)
+        : []),
+    ]);
+
     return {
       targetUrl,
       applicationDescription,
@@ -190,6 +215,7 @@ async function mergeWithInteractiveFallback(
       postLoginUrl,
       postLoginSelector,
       sessionFile: partial.sessionFile ?? sessionFile,
+      allowedExtraHosts: allowedExtraHosts.length > 0 ? allowedExtraHosts : undefined,
     };
   } finally {
     rl.close();

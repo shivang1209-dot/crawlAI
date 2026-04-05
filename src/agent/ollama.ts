@@ -93,7 +93,7 @@ export class OllamaPlanner implements PlannerProvider {
         content: [
           "You are an expert autonomous crawler for complex web applications and SPAs.",
           "Decide the next best browser actions using the current page state, recent network activity, and known routes.",
-          "Stay within the target application unless authentication requires the login URL.",
+          "Stay on allowed origins: target URL, login URL, and any allowedExtraHosts in the brief. Do not navigate elsewhere.",
           "Prefer selectors supplied in the observation and avoid repeating failed actions.",
           "Use at most 3 actions per turn.",
           "Coverage: prefer type \"navigate\" using URLs listed in coverageQueueHint (same-origin pages not yet visited).",

@@ -1,6 +1,7 @@
 Target URL: https://www.sh1v4ng.in
 Application Type/Architecture: Public portfolio website with landing sections, internal pages, and likely client-side transitions.
 Crawl Mode: unauthenticated
+# Extra allowed hosts: cdn.example.com, https://api.partner.test
 # For authenticated crawls, use a single natural-language line instead of key=value blocks:
 # Credentials Prompt: username alice password s3cret
 Objective: Map major routes, sections, contact surfaces, downloadable assets, and user journeys.

@@ -15,11 +15,11 @@ import type {
 import { appendNdjson, ensureDir, slugify, writeJson } from "../utils/fs.js";
 import { safeJsonParse } from "../utils/json.js";
 import { buildMermaidGraph, dedupeRouteEdges } from "../utils/routeGraph.js";
+import { allowedOriginsFromBrief } from "../utils/origins.js";
 import {
   canonicalizePageUrl,
   isHtmlNavigationTarget,
   pickUnvisitedNavigationTargets,
-  siteOriginFromBriefTarget,
 } from "../utils/urlCoverage.js";
 
 export class CrawlSession {
@@ -120,7 +120,7 @@ export class CrawlSession {
   }
 
   async recordObservation(observation: PageObservation): Promise<void> {
-    const origin = siteOriginFromBriefTarget(this.brief.targetUrl);
+    const allowedOrigins = allowedOriginsFromBrief(this.brief);
     this.stepsExecuted = Math.max(this.stepsExecuted, observation.step);
     this.lastUrl = observation.url;
     this.discoveredUrls.add(observation.url);
@@ -135,7 +135,7 @@ export class CrawlSession {
         continue;
       }
 
-      if (!isHtmlNavigationTarget(link.href, origin)) {
+      if (!isHtmlNavigationTarget(link.href, allowedOrigins)) {
         continue;
       }
 
@@ -153,7 +153,7 @@ export class CrawlSession {
         continue;
       }
 
-      if (!isHtmlNavigationTarget(request.url, origin)) {
+      if (!isHtmlNavigationTarget(request.url, allowedOrigins)) {
         continue;
       }
 
@@ -253,7 +253,7 @@ export class CrawlSession {
     return pickUnvisitedNavigationTargets({
       discoveredRawUrls: this.getDiscoveredUrls(),
       visitedCanonical: this.visitedCanonical,
-      siteOrigin: siteOriginFromBriefTarget(this.brief.targetUrl),
+      allowedOrigins: allowedOriginsFromBrief(this.brief),
       abandonedCanonical: this.abandonedNavigationCanonical,
     });
   }
@@ -306,10 +306,10 @@ export class CrawlSession {
   }
 
   private seedVisitedFromLegacyResumeState(state: SessionState): void {
-    const origin = siteOriginFromBriefTarget(this.brief.targetUrl);
+    const allowedOrigins = allowedOriginsFromBrief(this.brief);
     this.visitedCanonical.add(canonicalizePageUrl(state.lastUrl));
     for (const edge of state.routeEdges) {
-      if (edge.kind === "executed" && isHtmlNavigationTarget(edge.to, origin)) {
+      if (edge.kind === "executed" && isHtmlNavigationTarget(edge.to, allowedOrigins)) {
         this.visitedCanonical.add(canonicalizePageUrl(edge.to));
       }
     }

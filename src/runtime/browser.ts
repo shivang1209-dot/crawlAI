@@ -29,6 +29,7 @@ import type {
 } from "../types.js";
 import { ensureDir } from "../utils/fs.js";
 import { logWarn } from "../utils/logger.js";
+import { allowedOriginsFromBrief } from "../utils/origins.js";
 import { resolveLoginPlan } from "./auth.js";
 
 interface BrowserRuntimeOptions {
@@ -72,9 +73,8 @@ export class BrowserRuntime {
     this.authStatePath = options.authStatePath;
     this.resumeState = options.resumeState;
     this.loginPlanner = options.loginPlanner;
-    this.allowedOrigins.add(new URL(options.brief.targetUrl).origin);
-    if (options.brief.loginUrl) {
-      this.allowedOrigins.add(new URL(options.brief.loginUrl).origin);
+    for (const origin of allowedOriginsFromBrief(options.brief)) {
+      this.allowedOrigins.add(origin);
     }
   }
 

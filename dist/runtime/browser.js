@@ -4,6 +4,7 @@ import { chromium, } from "playwright";
 import { DEFAULT_HEADLESS, DEFAULT_LOGIN_FLOW_MAX_ATTEMPTS, DEFAULT_LOGIN_HASH_WAIT_MS, DEFAULT_LOGIN_POST_SUBMIT_WAIT_MS, DEFAULT_NAVIGATION_TIMEOUT_MS, DEFAULT_POST_ACTION_SETTLE_MS, } from "../config.js";
 import { ensureDir } from "../utils/fs.js";
 import { logWarn } from "../utils/logger.js";
+import { allowedOriginsFromBrief } from "../utils/origins.js";
 import { resolveLoginPlan } from "./auth.js";
 function normalizeUrl(url, base) {
     return new URL(url, base).toString();
@@ -36,9 +37,8 @@ export class BrowserRuntime {
         this.authStatePath = options.authStatePath;
         this.resumeState = options.resumeState;
         this.loginPlanner = options.loginPlanner;
-        this.allowedOrigins.add(new URL(options.brief.targetUrl).origin);
-        if (options.brief.loginUrl) {
-            this.allowedOrigins.add(new URL(options.brief.loginUrl).origin);
+        for (const origin of allowedOriginsFromBrief(options.brief)) {
+            this.allowedOrigins.add(origin);
         }
     }
     async launch() {
